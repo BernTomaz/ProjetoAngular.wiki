@@ -2,6 +2,7 @@
 
 O projeto segue a arquitetura padrão do Angular:
 
+```bash
  ProjetoAngular/  
   ├── src/  
   │   ├── app/  
@@ -16,7 +17,7 @@ O projeto segue a arquitetura padrão do Angular:
   ├── angular.json            # Configuração do Angular  
   ├── package.json            # Dependências do projeto  
   └── README.md  
-
+```
 ---
 
 
