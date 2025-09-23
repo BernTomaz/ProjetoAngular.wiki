@@ -149,5 +149,3 @@ export class AuthInterceptor implements HttpInterceptor {
 
 ✅ Assim garantimos uma integração segura, organizada e fácil de manter.
 
-✍️ Criado e mantido por BernTomaz  
-Licença: MIT
