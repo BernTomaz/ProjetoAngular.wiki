@@ -1,14 +1,15 @@
-# 🔌 API e Integração
+# API e Integração
 
-O **ProjetoAngular** pode se comunicar com APIs externas para buscar e enviar dados.  
-Abaixo estão exemplos de como essa integração é feita usando **HttpClient**.
+O ProjetoAngular pode se comunicar com APIs externas para buscar e enviar dados.  
+Abaixo estão exemplos de como essa integração é feita usando HttpClient.
 
 ---
 
-## 📥 Exemplo: Serviço de Usuários
+## Exemplo: Serviço de Usuários
+
 Arquivo: `user.service.ts`
 
-```typescript
+```ts
 import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { Observable } from 'rxjs';
@@ -31,10 +32,11 @@ export class UserService {
 
 ---
 
-## 🔑 Exemplo: Autenticação
+## Exemplo: Autenticação
+
 Arquivo: `auth.service.ts`
 
-```typescript
+```ts
 import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { Observable } from 'rxjs';
@@ -57,14 +59,14 @@ export class AuthService {
 ---
 
 ## ⚙️ Configuração de ambiente
+
 As URLs da API ficam configuradas no arquivo:
 
-```
-src/environments/environment.ts
-```
+`src/environments/environment.ts`
 
 Exemplo (desenvolvimento):
-```typescript
+
+```ts
 export const environment = {
   production: false,
   apiUrl: 'http://localhost:3000/api'
@@ -72,7 +74,8 @@ export const environment = {
 ```
 
 Exemplo (produção):
-```typescript
+
+```ts
 export const environment = {
   production: true,
   apiUrl: 'https://api.meuprojeto.com'
@@ -81,10 +84,11 @@ export const environment = {
 
 ---
 
-## 🛡️ Tratamento de erros com Interceptor
+## Tratamento de erros com Interceptor
+
 Arquivo: `error.interceptor.ts`
 
-```typescript
+```ts
 import { Injectable } from '@angular/core';
 import { HttpEvent, HttpInterceptor, HttpHandler, HttpRequest, HttpErrorResponse } from '@angular/common/http';
 import { Observable, throwError } from 'rxjs';
@@ -105,10 +109,11 @@ export class ErrorInterceptor implements HttpInterceptor {
 
 ---
 
-## 🔐 Adicionando Token de Autenticação
+## Adicionando Token de Autenticação
+
 Arquivo: `auth.interceptor.ts`
 
-```typescript
+```ts
 import { Injectable } from '@angular/core';
 import { HttpEvent, HttpInterceptor, HttpHandler, HttpRequest } from '@angular/common/http';
 import { Observable } from 'rxjs';
@@ -132,13 +137,17 @@ export class AuthInterceptor implements HttpInterceptor {
 
 ---
 
-## 📌 Boas práticas de integração
-- Centralizar todas as chamadas de API em **services**.  
-- Usar **interceptors** para autenticação e tratamento de erros.  
-- Manter URLs em `environment.ts` para facilitar deploys.  
-- Criar **models/interfaces** para tipar as respostas da API.  
+## Boas práticas de integração
+
+- Centralizar todas as chamadas de API em services.
+- Usar interceptors para autenticação e tratamento de erros.
+- Manter URLs em `environment.ts` para facilitar deploys.
+- Criar models/interfaces para tipar as respostas da API.
 - Sempre tratar erros com `catchError`.
 
 ---
 
 ✅ Assim garantimos uma integração segura, organizada e fácil de manter.
+
+✍️ Criado e mantido por BernTomaz  
+Licença: MIT
